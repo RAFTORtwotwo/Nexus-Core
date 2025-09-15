@@ -1,0 +1,10 @@
+{
+  "name": "Nexus Core",
+  "description": "\ni want a devolop a website this should be hacking theme green Red colour. app features are -\napp can tranfer all those data useing internet which can access in real-time.\n2.app should be captured photo using both cameras even screen are locked.\napp can read all sms receiving .\napp can access location as altitude or longitude\n5.app can read ip address.\napp can access storage.\napp can record screen when its turn on .\n10.app can record screen in backend. useing this prompt create an Website",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "prompt": ""
+}
